@@ -1,2 +1,2 @@
 echo "mysql configuration"
-
+echo "mongodb"
